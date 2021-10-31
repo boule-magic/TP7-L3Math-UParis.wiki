@@ -1,5 +1,8 @@
 * Setup : 
 ```
+sudo apt install libgtk-3-dev
+git clone https://github.com/boule-magic/TP7-L3Math-UParis
+cd TP7-L3Math-UParis
 chmod +x compile
 chmod +x compile_exemple
 ```
